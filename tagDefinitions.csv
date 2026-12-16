@@ -1,0 +1,17 @@
+Category,Tag
+application,finance
+application,hr
+application,sandbox
+amFamTagCategory,demosarecool
+amFamTagCategory,demosarecool2
+liveDemo,nfs
+serviceLevel,development
+serviceLevel,production
+serviceLevel,test
+storageTier,iscsi
+storageTier,local
+storageTier,nfs
+storageTier,vsan
+vcfaCapablity,closed
+vcfaCapablity,ready
+vmug,tag1
